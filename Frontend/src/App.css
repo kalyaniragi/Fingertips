@@ -1,0 +1,115 @@
+/* Page background */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f2f2f2;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Card container */
+.order-card {
+  width: 420px;
+  margin: 50px auto;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+.order-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+/* Label */
+.label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+/* Dropdown */
+.dropdown {
+  width: 100%;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* Table */
+.order-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+.order-table th,
+.order-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Table header */
+.order-table th {
+  background-color: #f5f5f5;
+  font-weight: bold;
+}
+
+/* Quantity input */
+.order-table input {
+  width: 60px;
+  padding: 4px;
+  text-align: center;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+/* Grand total row */
+.grand-total-row td {
+  font-weight: bold;
+  background-color: #fafafa;
+}
+
+/* Buttons container */
+.btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+/* Save button */
+.btn-save {
+  background-color: #5b9bd5;
+  color: #ffffff;
+  border: none;
+  padding: 8px 25px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-save:hover {
+  background-color: #4a8ac4;
+}
+
+/* Cancel button */
+.btn-cancel {
+  background-color: #ffffff;
+  color: #333333;
+  border: 1px solid #cccccc;
+  padding: 8px 25px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-cancel:hover {
+  background-color: #f0f0f0;
+}
